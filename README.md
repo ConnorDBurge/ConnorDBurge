@@ -4,4 +4,4 @@ Hi, I’m Connor. A Senior Software Engineer who enjoys building useful software
 
 [Agent Steve](https://github.com/agent-steve-01) and I building stuff together.
 
-Currently building an agentic software development organization workflow using OpenAI's Symphony specification in Go.
+Currently building a personal autonomous software engineering platform in Go.

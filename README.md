@@ -2,4 +2,4 @@ Hi, I’m Connor. A Senior Software Engineer who enjoys building useful software
 
 Currently building a personal autonomous software engineering platform in Go.
 
-Me and my [🧠 Brain](https://github.com/apps/connordburge-brain) building stuff together
+Me and my [🤖 Agent](https://github.com/apps/agent-burge) building stuff together
